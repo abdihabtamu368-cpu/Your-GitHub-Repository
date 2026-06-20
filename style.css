@@ -1,0 +1,20 @@
+body {
+    background-color: #f0f0f0;
+    font-family: Arial, sans-serif;
+
+    /* Bonus: Center the card */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.card {
+    width: 300px;
+    border: 2px solid #333;
+    padding: 20px;
+    margin: 20px;
+    background-color: white;
+    color: #333;
+    text-align: center;
+}
